@@ -1,0 +1,17 @@
+{%extends "base.html" %}
+{% block body %}
+    <h2>{{the_title}}</h2>
+    <p>You submitted the following data:</p>
+    <table>
+        <tr><td>Phrase:</td><td>{{the_phrase}}</td></tr>
+        <tr><td>Letters:</td><td>{{the_letters}}</td></tr>
+    </table>
+    <p>When "{{the_phrase}}" is searched for the letters "{{the_letters}}", the following results are returned:</p>
+    <p>{{the_results}}</p>
+    <form action="/viewlog" method="get">
+    <p><input type="submit" value="View Log" /></p>
+    </form>
+    <form action="/entry" method="get">
+    <p><input type="submit" value="Search Again" /></p>
+    </form>
+{% endblock %}
